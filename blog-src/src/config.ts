@@ -8,7 +8,7 @@ export const STUDIO_URL_VI = 'https://bumstudio.net/vi/';
 // Google Play link (package net.bumstudio.rpsgame).
 export const PLAY_STORE_URL =
   'https://play.google.com/store/apps/details?id=net.bumstudio.rpsgame';
-export const CONTACT_EMAIL = 'hello@bumstudio.net';
+export const CONTACT_EMAIL = 'bumstudio.app@gmail.com';
 
 export const CATEGORIES = ['News', 'Guides', 'Updates'] as const;
 
